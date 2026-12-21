@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/at0m-b0mb/Trident-FlipperZero.git
-    commit_sha: COMMIT_SHA_PLACEHOLDER
+    commit_sha: 7af293a9f169d7fc6933c234ae8c8927e3938fa7
 
 name: Trident
 id: trident
