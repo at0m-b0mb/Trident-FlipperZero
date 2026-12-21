@@ -58,9 +58,11 @@ bool trident_scene_wifi_on_event(void* context, SceneManagerEvent event) {
         consumed = true;
         switch(event.event) {
         case WifiScanAp:
+            strncpy(app->stop_follow_up, MARAUDER_CMD_LIST_AP, sizeof(app->stop_follow_up) - 1);
             trident_launch(app, "Scan APs", MARAUDER_CMD_SCAN_AP, false);
             break;
         case WifiScanSta:
+            strncpy(app->stop_follow_up, MARAUDER_CMD_LIST_STA, sizeof(app->stop_follow_up) - 1);
             trident_launch(app, "Scan Stations", MARAUDER_CMD_SCAN_STA, false);
             break;
         case WifiSigmon:
