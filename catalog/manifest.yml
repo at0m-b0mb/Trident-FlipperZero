@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/at0m-b0mb/Trident-FlipperZero.git
-    commit_sha: d612183f7022c914ba339530f2533d9bc056efb1
+    commit_sha: ed745dc7984450f7647ae126374dad9820f4ec8f
 short_description: One control surface for a 3-in-1 ESP32 + NRF24 + CC1101 expansion board. Spectrum analyzers, signal finder, Wi-Fi/BLE/Sub-GHz tools.
 description: |
   Trident drives all three radios of a combined ESP32 + NRF24 + CC1101 expansion board from a single app. Each radio has its own tools — spectrum analyzers, signal finders, packet sniffers — and the ESP32 side provides full Marauder serial CLI coverage with a live scrolling console. Settings persist across runs, and every attack is gated behind a confirmation screen.
