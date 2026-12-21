@@ -25,7 +25,7 @@
 #include "views/meter_view.h"
 #include "scenes/trident_scene.h"
 
-#define TRIDENT_VERSION   "1.3"
+#define TRIDENT_VERSION   "1.4"
 #define TRIDENT_CMD_MAX   64
 #define TRIDENT_TITLE_MAX 24
 #define TRIDENT_LINK_TIMEOUT_MS \
